@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thực hành</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Arial', sans-serif; background: #f4f7f6; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .menu-container { width: 90%; max-width: 800px; text-align: center; }
+        h1 { margin-bottom: 30px; color: #2c3e50; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-decoration: none; color: #333; transition: 0.3s; border-top: 5px solid #1877f2; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+        .card h3 { margin-bottom: 10px; color: #1877f2; }
+        .card p { font-size: 14px; color: #666; }
+        .card.color-2 { border-top-color: #00a400; }
+        .card.color-3 { border-top-color: #e74c3c; }
+        .profile-header {
+        text-align: center;
+        padding: 40px 0 20px;
+        }
+        .avatar-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%; 
+            border: 4px solid #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+        .user-name {
+            margin: 0;
+            color: #2c3e50;
+            font-size: 24px;
+        }
+        .user-sub {
+            color: #7f8c8d;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <div class="profile-header">
+            <img src="img/avt_Quang.jpg" alt="Avatar" class="avatar-img">
+            <h1 class="user-name">Dương Đăng Quang</h1>
+        </div>
+        <div class="grid">
+            <a href="baitap01.html" class="card">
+                <h3>Bài Tập 01</h3>
+                <p>Danh sách sản phẩm & Tìm kiếm </p>
+            </a>
+            <a href="baitap02.html" class="card color-2">
+                <h3>Bài Tập 02</h3>
+                <p>Form Đăng ký </p>
+            </a>
+            <a href="baitap03.html" class="card color-3">
+                <h3>Bài Tập 03</h3>
+                <p>Đồng hồ đếm ngược 10 Phút</p>
+            </a>
+             <a href="baitap14.html" class="card color-3">
+                <h3>Bài Tập 14</h3>
+                <p>Memory Card Flip Game </p>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 03 - Countdown Timer</title>
+    <link rel="stylesheet" href="css/style_03.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="timer-container">
+            <h1>Thời gian còn lại</h1>
+            <div id="timerDisplay">10:00</div>
+            <button id="startBtn">Bắt đầu</button>
+        </div>
+
+        <div class="back-home-container">
+            <a href="index.html" class="back-link">← Quay lại Trang chủ</a>
+        </div>
+    </div>
+
+    <div id="alertModal" class="modal">
+        <div class="modal-content">
+            <h2>Hết giờ!</h2>
+            <p>Thời gian đếm ngược đã kết thúc.</p>
+            <button onclick="location.reload()">Làm lại</button>
+        </div>
+    </div>
+
+    <script src="js/script_03.js"></script>
+</body>
+</html>

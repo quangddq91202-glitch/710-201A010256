@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 02 - Form Đăng Ký</title>
+    <link rel="stylesheet" href="css/style_02.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        
+        <div class="registration-container">
+            <form id="registrationForm">
+                <h2>Tạo Tài Khoản</h2>
+                
+                <div class="form-group">
+                    <label for="fullName">Họ và tên</label>
+                    <input type="text" id="fullName" placeholder="Văn A" required>
+                    <small class="error-text" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="example@gmail.com" required>
+                    <small class="error-text" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mật khẩu</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                    <small class="error-text" id="passwordError"></small>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">Tôi đồng ý với các điều khoản dịch vụ</label>
+                </div>
+
+                <button type="submit" id="submitBtn">Đăng Ký</button>
+                <div id="successMsg" class="success-message">Đăng ký thành công!</div>
+            </form>
+        </div>
+
+        <div class="back-home-container">
+            <a href="index.html" class="back-link">← Quay lại Trang chủ</a>
+        </div>
+
+    </div>
+
+    <script src="js/script_02.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.registration-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px; 
+}
+
+h2 { text-align: center; margin-bottom: 20px; color: #1c1e21; }
+
+.form-group { margin-bottom: 15px; }
+
+label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 14px; }
+
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus { border-color: #1877f2; }
+
+.checkbox-group { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #00a400;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover { background-color: #008a00; }
+
+.error-text { color: #d32f2f; font-size: 12px; display: block; margin-top: 4px; }
+
+.success-message {
+    display: none;
+    text-align: center;
+    color: #2e7d32;
+    background: #e8f5e9;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.form-wrapper {
+    display: flex; justify-content: center; align-items: center; min-height: 80vh;
+}
+
+.reg-form {
+    background: white; padding: 30px; border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 100%; max-width: 400px;
+}
+
+.input-group { margin-bottom: 15px; }
+.input-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+.input-group input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+
+.error { color: #e74c3c; font-size: 12px; height: 15px; }
+
+
+@media (max-width: 480px) {
+    .reg-form { margin: 15px; padding: 20px; }
+    .registration-container { margin: 20px; padding: 20px; }
+}
+
+body {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.back-home-container {
+    margin-top: 20px; 
+    text-align: center;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #606770; 
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: #1877f2; 
+    text-decoration: underline;
+}

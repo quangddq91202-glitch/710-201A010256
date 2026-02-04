@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 01 - Danh sách sản phẩm</title>
+    <link rel="stylesheet" href="css/style_01.css">
+</head>
+<body>
+
+    <div class="product-container">
+        <h1>Cửa Hàng Công Nghệ</h1>
+        
+        <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm theo tên...">
+        
+        <div id="productGrid" class="product-grid"></div>
+
+        <p id="errorMsg" style="display:none; color: #e74c3c; margin-top: 20px; font-weight: bold;">
+            Không tìm thấy sản phẩm nào phù hợp!
+        </p>
+        
+        <div class="back-home-container">
+            <a href="index.html" class="back-link">← Quay lại</a>
+        </div>
+    </div>
+
+    <script src="js/script_01.js"></script>
+</body>
+</html>
